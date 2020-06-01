@@ -1,0 +1,43 @@
+:numbered:
+= Script para gerenciamento de containers Docker
+
+Para executar os comandos abaixo, abra um terminal no diretório scripts.
+
+== Download dos Containers do Docker Hub
+
+Faça download e execute o conteiner com o servidor de banco de dados:
+
+[source,bash]
+----
+./docker.sh database pull
+./docker.sh database run
+----
+
+Edite o arquivo `.env.production` (ou crie baseado no `.env` do seu ambiente de desenvolvimento),
+informando o IP local do container do servidor de banco de dados.
+
+Faça download e execute o conteiner com a aplicação Node.js:
+
+
+[source,bash]
+----
+./docker.sh backend pull
+./docker.sh backend run
+----
+
+
+== Construindo os Containers da Aplicação Servidora
+
+=== Construindo Container para o Banco de Dados
+
+[source,bash]
+----
+./docker.sh database build
+----
+
+=== Construindo Container para o Backend Node.js
+
+[source,bash]
+----
+./docker.sh backend build
+----
