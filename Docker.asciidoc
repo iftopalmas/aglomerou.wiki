@@ -28,6 +28,9 @@ Faça download e execute o conteiner com a aplicação Node.js:
 
 == Construindo os Containers da Aplicação Servidora
 
+Se você não deseja baixar as imagens do Docker Hub usando os comandos acima
+e quer você mesmo construir os containers, siga os passos abaixo.
+
 === Construindo Container para o Banco de Dados
 
 [source,bash]
