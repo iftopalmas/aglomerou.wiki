@@ -1,0 +1,3 @@
+Alguns pontos importantes a serem observados no uso da API do Google Maps:
+
+- https://developers.google.com/maps/documentation/javascript/get-api-key?authuser=1
