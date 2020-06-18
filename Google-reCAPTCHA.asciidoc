@@ -1,0 +1,2 @@
+O backend usa o https://www.google.com/recaptcha[Google reCAPTCHA] para registro de dispositivos. 
+A chave secreta para uso do serviço no backend e a chave pública para uso nas aplicaões clientes podem ser https://www.google.com/recaptcha/admin[obtida ligando aqui].
