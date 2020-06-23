@@ -3,3 +3,4 @@ Alguns pontos importantes a serem observados no uso da API do Google Maps:
 - https://developers.google.com/maps/documentation/javascript/get-api-key?authuser=1[Uso da chave secreta da API]
 - https://developers.google.com/maps/billing-credits?authuser=1[Conta de testes por 12 meses]
 - https://cloud.google.com/maps-platform/pricing/sheet/?authuser=2&_ga=2.133424971.418386534.1592514621-1374837443.1592317054[Informações sobre custo de uso da API]
+- https://developers.google.com/maps/documentation/api-picker[Google Maps API Picker]: permite encontrar a API que você precisa a partir da informação de algumas keywords sobre o que pretende desenvolver.
